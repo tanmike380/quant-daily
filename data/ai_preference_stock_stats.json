@@ -302,65 +302,65 @@
       "5": {
         "horizon_day_count": 5,
         "metric_definition": "T+5 胜率：每只 Top8 推荐股为一个样本，按推荐日后首个交易日开盘买入，若 T+N 收盘相对基准价上涨则记为赢。",
-        "validated_sample_count": 888,
-        "pending_sample_count": 24,
-        "win_count": 432,
+        "validated_sample_count": 896,
+        "pending_sample_count": 16,
+        "win_count": 440,
         "loss_or_flat_count": 456,
-        "win_rate_pct": 48.65,
+        "win_rate_pct": 49.11,
         "coverage_start_date": "2026-04-01",
-        "coverage_end_date": "2026-11-19",
-        "current_date": "2026-11-26",
+        "coverage_end_date": "2026-11-20",
+        "current_date": "2026-11-29",
         "per_rank_stat_list": [
           {
             "final_rank": 1,
-            "sample_count": 111,
-            "win_count": 58,
-            "win_rate_pct": 52.25
+            "sample_count": 112,
+            "win_count": 59,
+            "win_rate_pct": 52.68
           },
           {
             "final_rank": 2,
-            "sample_count": 111,
-            "win_count": 56,
-            "win_rate_pct": 50.45
+            "sample_count": 112,
+            "win_count": 57,
+            "win_rate_pct": 50.89
           },
           {
             "final_rank": 3,
-            "sample_count": 111,
-            "win_count": 60,
-            "win_rate_pct": 54.05
+            "sample_count": 112,
+            "win_count": 61,
+            "win_rate_pct": 54.46
           },
           {
             "final_rank": 4,
-            "sample_count": 111,
-            "win_count": 50,
-            "win_rate_pct": 45.05
+            "sample_count": 112,
+            "win_count": 51,
+            "win_rate_pct": 45.54
           },
           {
             "final_rank": 5,
-            "sample_count": 111,
-            "win_count": 56,
-            "win_rate_pct": 50.45
+            "sample_count": 112,
+            "win_count": 57,
+            "win_rate_pct": 50.89
           },
           {
             "final_rank": 6,
-            "sample_count": 111,
-            "win_count": 48,
-            "win_rate_pct": 43.24
+            "sample_count": 112,
+            "win_count": 49,
+            "win_rate_pct": 43.75
           },
           {
             "final_rank": 7,
-            "sample_count": 111,
-            "win_count": 48,
-            "win_rate_pct": 43.24
+            "sample_count": 112,
+            "win_count": 49,
+            "win_rate_pct": 43.75
           },
           {
             "final_rank": 8,
-            "sample_count": 111,
-            "win_count": 56,
-            "win_rate_pct": 50.45
+            "sample_count": 112,
+            "win_count": 57,
+            "win_rate_pct": 50.89
           }
         ],
-        "reason_text": "仅统计已经走满 T+5 的历史推荐；太新的推荐样本 24 个暂不计入。",
+        "reason_text": "仅统计已经走满 T+5 的历史推荐；太新的推荐样本 16 个暂不计入。",
         "status": "ready"
       },
       "10": {
@@ -373,7 +373,7 @@
         "win_rate_pct": 47.71,
         "coverage_start_date": "2026-04-01",
         "coverage_end_date": "2026-11-12",
-        "current_date": "2026-11-26",
+        "current_date": "2026-11-29",
         "per_rank_stat_list": [
           {
             "final_rank": 1,
@@ -437,7 +437,7 @@
         "win_rate_pct": 45.43,
         "coverage_start_date": "2026-04-01",
         "coverage_end_date": "2026-10-28",
-        "current_date": "2026-11-26",
+        "current_date": "2026-11-29",
         "per_rank_stat_list": [
           {
             "final_rank": 1,
@@ -502,7 +502,7 @@
       "win_rate_pct": 47.71,
       "coverage_start_date": "2026-04-01",
       "coverage_end_date": "2026-11-12",
-      "current_date": "2026-11-26",
+      "current_date": "2026-11-29",
       "per_rank_stat_list": [
         {
           "final_rank": 1,
