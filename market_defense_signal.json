@@ -1,8 +1,8 @@
 {
   "market_defense_signal": {
     "is_active": false,
-    "signal_date": "2026-12-15",
-    "generated_at": "2026-12-15T20:00:26",
+    "signal_date": "2026-12-16",
+    "generated_at": "2026-12-16T20:00:37",
     "defense_level": "normal_attack",
     "headline_text": "市场防守信号未触发，系统维持正常进攻模式",
     "summary_text": "当前防守分数为0，未达到7分阈值；full pipeline 将继续原始股票筛选链路。",
@@ -103,7 +103,7 @@
         "rule_name": "A股主线高beta杀跌",
         "score": 2,
         "threshold_text": "CPO、PCB、先进封装、AI算力等系统近期高beta主线中，至少一个板块单日跌幅达到4%。",
-        "observed_text": "共封装光学(CPO)+0.39%，PCB概念+0.42%，先进封装+1.21%，存储芯片+1.27%，英伟达概念-0.00%，算力租赁-1.70%。",
+        "observed_text": "共封装光学(CPO)+1.31%，PCB概念+0.54%，先进封装+0.30%，存储芯片+0.14%，英伟达概念+0.82%，算力租赁-0.44%。",
         "is_triggered": false,
         "data_source_list": [
           {
@@ -113,7 +113,7 @@
             "source_url": null,
             "is_available": true,
             "close": null,
-            "pct_change": 0.39,
+            "pct_change": 1.31,
             "error_text": null
           },
           {
@@ -123,7 +123,7 @@
             "source_url": null,
             "is_available": true,
             "close": null,
-            "pct_change": 0.42,
+            "pct_change": 0.54,
             "error_text": null
           },
           {
@@ -133,7 +133,7 @@
             "source_url": null,
             "is_available": true,
             "close": null,
-            "pct_change": 1.21,
+            "pct_change": 0.3,
             "error_text": null
           },
           {
@@ -143,7 +143,7 @@
             "source_url": null,
             "is_available": true,
             "close": null,
-            "pct_change": 1.27,
+            "pct_change": 0.14,
             "error_text": null
           },
           {
@@ -153,7 +153,7 @@
             "source_url": null,
             "is_available": true,
             "close": null,
-            "pct_change": -0.0,
+            "pct_change": 0.82,
             "error_text": null
           },
           {
@@ -163,7 +163,7 @@
             "source_url": null,
             "is_available": true,
             "close": null,
-            "pct_change": -1.7,
+            "pct_change": -0.44,
             "error_text": null
           }
         ]
@@ -251,8 +251,8 @@
         "name": "共封装光学(CPO)",
         "source": "akshare_ths_concept_info",
         "is_available": true,
-        "pct_change": 0.39,
-        "amount_yi": 1986.11
+        "pct_change": 1.31,
+        "amount_yi": 2565.91
       },
       {
         "market": "a_share_theme",
@@ -260,8 +260,8 @@
         "name": "PCB概念",
         "source": "akshare_ths_concept_info",
         "is_available": true,
-        "pct_change": 0.42,
-        "amount_yi": 978.55
+        "pct_change": 0.54,
+        "amount_yi": 1153.46
       },
       {
         "market": "a_share_theme",
@@ -269,8 +269,8 @@
         "name": "先进封装",
         "source": "akshare_ths_concept_info",
         "is_available": true,
-        "pct_change": 1.21,
-        "amount_yi": 1492.4
+        "pct_change": 0.3,
+        "amount_yi": 1670.3
       },
       {
         "market": "a_share_theme",
@@ -278,8 +278,8 @@
         "name": "存储芯片",
         "source": "akshare_ths_concept_info",
         "is_available": true,
-        "pct_change": 1.27,
-        "amount_yi": 1725.04
+        "pct_change": 0.14,
+        "amount_yi": 1883.48
       },
       {
         "market": "a_share_theme",
@@ -287,8 +287,8 @@
         "name": "英伟达概念",
         "source": "akshare_ths_concept_info",
         "is_available": true,
-        "pct_change": -0.0,
-        "amount_yi": 541.44
+        "pct_change": 0.82,
+        "amount_yi": 699.25
       },
       {
         "market": "a_share_theme",
@@ -296,8 +296,8 @@
         "name": "算力租赁",
         "source": "akshare_ths_concept_info",
         "is_available": true,
-        "pct_change": -1.7,
-        "amount_yi": 691.24
+        "pct_change": -0.44,
+        "amount_yi": 726.29
       }
     ],
     "source_note_list": [
