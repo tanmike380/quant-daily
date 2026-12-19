@@ -309,7 +309,7 @@
         "win_rate_pct": 50.0,
         "coverage_start_date": "2026-04-01",
         "coverage_end_date": "2026-11-26",
-        "current_date": "2026-12-17",
+        "current_date": "2026-12-19",
         "per_rank_stat_list": [
           {
             "final_rank": 1,
@@ -373,7 +373,7 @@
         "win_rate_pct": 49.45,
         "coverage_start_date": "2026-04-01",
         "coverage_end_date": "2026-11-26",
-        "current_date": "2026-12-17",
+        "current_date": "2026-12-19",
         "per_rank_stat_list": [
           {
             "final_rank": 1,
@@ -430,65 +430,65 @@
       "20": {
         "horizon_day_count": 20,
         "metric_definition": "T+20 胜率：每只 Top8 推荐股为一个样本，按推荐日后首个交易日开盘买入，若 T+N 收盘相对基准价上涨则记为赢。",
-        "validated_sample_count": 888,
-        "pending_sample_count": 24,
-        "win_count": 409,
-        "loss_or_flat_count": 479,
-        "win_rate_pct": 46.06,
+        "validated_sample_count": 896,
+        "pending_sample_count": 16,
+        "win_count": 416,
+        "loss_or_flat_count": 480,
+        "win_rate_pct": 46.43,
         "coverage_start_date": "2026-04-01",
-        "coverage_end_date": "2026-11-19",
-        "current_date": "2026-12-17",
+        "coverage_end_date": "2026-11-20",
+        "current_date": "2026-12-19",
         "per_rank_stat_list": [
           {
             "final_rank": 1,
-            "sample_count": 111,
-            "win_count": 52,
-            "win_rate_pct": 46.85
+            "sample_count": 112,
+            "win_count": 53,
+            "win_rate_pct": 47.32
           },
           {
             "final_rank": 2,
-            "sample_count": 111,
-            "win_count": 51,
-            "win_rate_pct": 45.95
+            "sample_count": 112,
+            "win_count": 52,
+            "win_rate_pct": 46.43
           },
           {
             "final_rank": 3,
-            "sample_count": 111,
-            "win_count": 57,
-            "win_rate_pct": 51.35
+            "sample_count": 112,
+            "win_count": 58,
+            "win_rate_pct": 51.79
           },
           {
             "final_rank": 4,
-            "sample_count": 111,
-            "win_count": 56,
-            "win_rate_pct": 50.45
+            "sample_count": 112,
+            "win_count": 57,
+            "win_rate_pct": 50.89
           },
           {
             "final_rank": 5,
-            "sample_count": 111,
+            "sample_count": 112,
             "win_count": 47,
-            "win_rate_pct": 42.34
+            "win_rate_pct": 41.96
           },
           {
             "final_rank": 6,
-            "sample_count": 111,
-            "win_count": 56,
-            "win_rate_pct": 50.45
+            "sample_count": 112,
+            "win_count": 57,
+            "win_rate_pct": 50.89
           },
           {
             "final_rank": 7,
-            "sample_count": 111,
-            "win_count": 46,
-            "win_rate_pct": 41.44
+            "sample_count": 112,
+            "win_count": 47,
+            "win_rate_pct": 41.96
           },
           {
             "final_rank": 8,
-            "sample_count": 111,
-            "win_count": 44,
-            "win_rate_pct": 39.64
+            "sample_count": 112,
+            "win_count": 45,
+            "win_rate_pct": 40.18
           }
         ],
-        "reason_text": "仅统计已经走满 T+20 的历史推荐；太新的推荐样本 24 个暂不计入。",
+        "reason_text": "仅统计已经走满 T+20 的历史推荐；太新的推荐样本 16 个暂不计入。",
         "status": "ready"
       }
     },
@@ -502,7 +502,7 @@
       "win_rate_pct": 49.45,
       "coverage_start_date": "2026-04-01",
       "coverage_end_date": "2026-11-26",
-      "current_date": "2026-12-17",
+      "current_date": "2026-12-19",
       "per_rank_stat_list": [
         {
           "final_rank": 1,
