@@ -59,9 +59,9 @@
           "oneil_canslim_view": {
             "level": "strong",
             "target_price_range": {
-              "low": 35.99,
-              "center": 36.87,
-              "high": 37.74,
+              "low": 35.58,
+              "center": 36.44,
+              "high": 37.31,
               "currency": "CNY"
             },
             "bull_case_text": "目标区间由 oneil_calculator_signal 锁定；Top selector 只判断该区间是否能被 CAN SLIM 证据支持，不再自行改写数值。",
@@ -71,8 +71,8 @@
           "invalid_condition": "目标区间在以下条件下失效：1）连续两季经营现金流无改善或扣非净利环比下滑；2）ABF载板或FCBGA量产进度不及预期；3）AI算力/CPO/PCB主线退潮；4）大资金持续净流出且融资余额继续下降；5）跌破前低支撑且短期无法收复。",
           "calculator_lock_status": "locked",
           "current_price_reference": {
-            "latest_trade_date": "2026-12-18",
-            "latest_close_price": 29.3,
+            "latest_trade_date": "2026-12-21",
+            "latest_close_price": 28.96,
             "source": "publish_price_refresh.tushare_daily"
           },
           "target_price_consistency_status": "ready"
@@ -85,16 +85,16 @@
             "source": "rule_fallback",
             "reason_text": "近20日平均换手率约7.7424%，20日平均成交额约4738964.6849，20日平均流通市值约6038547.6601，符合低换手、高容量承接或容量核心识别的机构大票/中军特征。"
           },
-          "current_price": 29.3,
+          "current_price": 28.96,
           "predicted_upside_pct_range": {
-            "low": 22.8328,
-            "center": 25.8362,
-            "high": 28.8055
+            "low": 22.8591,
+            "center": 25.8287,
+            "high": 28.8329
           },
           "predicted_target_price_range": {
-            "low": 35.99,
-            "center": 36.87,
-            "high": 37.74,
+            "low": 35.58,
+            "center": 36.44,
+            "high": 37.31,
             "currency": "CNY"
           },
           "fresh_calculation_upside_pct_range": {
@@ -103,21 +103,21 @@
             "high": 28.8284
           },
           "fresh_calculation_target_price_range": {
-            "low": 35.99,
-            "center": 36.87,
-            "high": 37.75,
+            "low": 35.57,
+            "center": 36.44,
+            "high": 37.31,
             "currency": "CNY"
           },
           "target_price_calculation_signal": {
             "status": "price_rebased_from_persisted_upside",
             "source": "oneil_calculator",
             "target_price_range": {
-              "low": 35.99,
-              "center": 36.87,
-              "high": 37.74,
+              "low": 35.58,
+              "center": 36.44,
+              "high": 37.31,
               "currency": "CNY"
             },
-            "current_price": 29.3,
+            "current_price": 28.96,
             "reason_text": "沿用低频维护的上涨百分比区间，并按最新收盘价重新映射为当前价格目标区间。"
           },
           "factor_score_map": {
@@ -172,7 +172,7 @@
             "stock_name": "兴森科技",
             "updated_at": "2026-11-01",
             "source_result_date": "2026-10-30",
-            "latest_trade_date": "2026-12-18",
+            "latest_trade_date": "2026-12-21",
             "research_coverage_status": "can_slim_available",
             "source": "target_price_calculator_db",
             "price_refresh_source": "can_slim_research_db.current_fundamental_signal"
@@ -278,9 +278,9 @@
           "oneil_canslim_view": {
             "level": "strong",
             "target_price_range": {
-              "low": 54.2,
-              "center": 55.35,
-              "high": 55.64,
+              "low": 54.76,
+              "center": 55.92,
+              "high": 56.22,
               "currency": "CNY"
             },
             "bull_case_text": "目标区间由 oneil_calculator_signal 锁定；Top selector 只判断该区间是否能被 CAN SLIM 证据支持，不再自行改写数值。",
@@ -290,8 +290,8 @@
           "invalid_condition": "若下一季度财报营收/利润增速显著放缓、经营现金流持续为负或恶化、CPO/光通信主线整体退潮资金大幅流出、大单资金持续大幅净流出、定增方案引发市场负面反应或股本稀释超预期，则目标区间失效。",
           "calculator_lock_status": "locked",
           "current_price_reference": {
-            "latest_trade_date": "2026-12-18",
-            "latest_close_price": 38.37,
+            "latest_trade_date": "2026-12-21",
+            "latest_close_price": 38.77,
             "source": "publish_price_refresh.tushare_daily"
           },
           "target_price_consistency_status": "ready"
@@ -304,16 +304,16 @@
             "source": "rule_fallback",
             "reason_text": "近20日平均换手率约6.2451%，20日平均成交额约9688928.1909，20日平均流通市值约15126361.3926，符合低换手、高容量承接或容量核心识别的机构大票/中军特征。"
           },
-          "current_price": 38.37,
+          "current_price": 38.77,
           "predicted_upside_pct_range": {
-            "low": 41.2562,
-            "center": 44.2533,
-            "high": 45.0091
+            "low": 41.2432,
+            "center": 44.2352,
+            "high": 45.009
           },
           "predicted_target_price_range": {
-            "low": 54.2,
-            "center": 55.35,
-            "high": 55.64,
+            "low": 54.76,
+            "center": 55.92,
+            "high": 56.22,
             "currency": "CNY"
           },
           "fresh_calculation_upside_pct_range": {
@@ -322,21 +322,21 @@
             "high": 45.0
           },
           "fresh_calculation_target_price_range": {
-            "low": 54.2,
-            "center": 55.35,
-            "high": 55.64,
+            "low": 54.76,
+            "center": 55.93,
+            "high": 56.22,
             "currency": "CNY"
           },
           "target_price_calculation_signal": {
             "status": "price_rebased_from_persisted_upside",
             "source": "oneil_calculator",
             "target_price_range": {
-              "low": 54.2,
-              "center": 55.35,
-              "high": 55.64,
+              "low": 54.76,
+              "center": 55.92,
+              "high": 56.22,
               "currency": "CNY"
             },
-            "current_price": 38.37,
+            "current_price": 38.77,
             "reason_text": "沿用低频维护的上涨百分比区间，并按最新收盘价重新映射为当前价格目标区间。"
           },
           "factor_score_map": {
@@ -391,7 +391,7 @@
             "stock_name": "亨通光电",
             "updated_at": "2026-11-01",
             "source_result_date": "2026-10-30",
-            "latest_trade_date": "2026-12-18",
+            "latest_trade_date": "2026-12-21",
             "research_coverage_status": "can_slim_available",
             "source": "target_price_calculator_db",
             "price_refresh_source": "can_slim_research_db.current_fundamental_signal"
@@ -500,9 +500,9 @@
           "oneil_canslim_view": {
             "level": "strong",
             "target_price_range": {
-              "low": 89.38,
-              "center": 91.39,
-              "high": 93.41,
+              "low": 89.66,
+              "center": 91.68,
+              "high": 93.7,
               "currency": "CNY"
             },
             "bull_case_text": "目标区间由 oneil_calculator_signal 锁定；Top selector 只判断该区间是否能被 CAN SLIM 证据支持，不再自行改写数值。",
@@ -512,8 +512,8 @@
           "invalid_condition": "以下条件将令目标区间失效：1）CPO/光通信主线退潮或排名大幅下滑；2）下一季度光模块营收增速显著放缓或 Q3 加速趋势不可持续；3）扣非利润持续弱于归母利润（非经常性收益占比继续扩大）；4）经营现金流持续大额为负且无改善迹象；5）大资金持续净流出且融资余额继续减少；6）跌破当前价格的关键支撑位且无法收复。",
           "calculator_lock_status": "locked",
           "current_price_reference": {
-            "latest_trade_date": "2026-12-18",
-            "latest_close_price": 67.11,
+            "latest_trade_date": "2026-12-21",
+            "latest_close_price": 67.32,
             "source": "publish_price_refresh.tushare_daily"
           },
           "target_price_consistency_status": "ready"
@@ -526,16 +526,16 @@
             "source": "rule_fallback",
             "reason_text": "近20日平均换手率约4.5272%，20日平均成交额约4601347.3412，20日平均流通市值约9859914.7027，符合低换手、高容量承接或容量核心识别的机构大票/中军特征。"
           },
-          "current_price": 67.11,
+          "current_price": 67.32,
           "predicted_upside_pct_range": {
-            "low": 33.1843,
-            "center": 36.1794,
-            "high": 39.1894
+            "low": 33.1848,
+            "center": 36.1854,
+            "high": 39.186
           },
           "predicted_target_price_range": {
-            "low": 89.38,
-            "center": 91.39,
-            "high": 93.41,
+            "low": 89.66,
+            "center": 91.68,
+            "high": 93.7,
             "currency": "CNY"
           },
           "fresh_calculation_upside_pct_range": {
@@ -544,21 +544,21 @@
             "high": 39.1834
           },
           "fresh_calculation_target_price_range": {
-            "low": 89.38,
-            "center": 91.39,
-            "high": 93.41,
+            "low": 89.66,
+            "center": 91.68,
+            "high": 93.7,
             "currency": "CNY"
           },
           "target_price_calculation_signal": {
             "status": "price_rebased_from_persisted_upside",
             "source": "oneil_calculator",
             "target_price_range": {
-              "low": 89.38,
-              "center": 91.39,
-              "high": 93.41,
+              "low": 89.66,
+              "center": 91.68,
+              "high": 93.7,
               "currency": "CNY"
             },
-            "current_price": 67.11,
+            "current_price": 67.32,
             "reason_text": "沿用低频维护的上涨百分比区间，并按最新收盘价重新映射为当前价格目标区间。"
           },
           "factor_score_map": {
@@ -613,7 +613,7 @@
             "stock_name": "华工科技",
             "updated_at": "2026-11-01",
             "source_result_date": "2026-10-30",
-            "latest_trade_date": "2026-12-18",
+            "latest_trade_date": "2026-12-21",
             "research_coverage_status": "can_slim_available",
             "source": "target_price_calculator_db",
             "price_refresh_source": "can_slim_research_db.current_fundamental_signal"
@@ -722,9 +722,9 @@
           "oneil_canslim_view": {
             "level": "strong",
             "target_price_range": {
-              "low": 113.71,
-              "center": 113.71,
-              "high": 113.71,
+              "low": 113.4,
+              "center": 113.4,
+              "high": 113.4,
               "currency": "CNY"
             },
             "bull_case_text": "目标区间由 oneil_calculator_signal 锁定；Top selector 只判断该区间是否能被 CAN SLIM 证据支持，不再自行改写数值。",
@@ -734,8 +734,8 @@
           "invalid_condition": "目标区间在以下条件下失效：1）连续季度营收或利润增速大幅下滑，AI PCB/光模块需求不及预期；2）AI 算力资本开支放缓导致高端 PCB 订单萎缩；3）H 股发行后股本摊薄超预期且募投项目进展缓慢；4）资产负债率持续攀升引发流动性风险；5）CPO/PCB 主线退潮，板块资金持续流出且无改善迹象；6）经营现金流持续恶化，现金流/利润比进一步下降。",
           "calculator_lock_status": "locked",
           "current_price_reference": {
-            "latest_trade_date": "2026-12-18",
-            "latest_close_price": 78.42,
+            "latest_trade_date": "2026-12-21",
+            "latest_close_price": 78.21,
             "source": "publish_price_refresh.tushare_daily"
           },
           "target_price_consistency_status": "ready"
@@ -748,16 +748,16 @@
             "source": "rule_fallback",
             "reason_text": "近20日平均换手率约4.3197%，20日平均成交额约10540466.0075，20日平均流通市值约24371951.3825，符合低换手、高容量承接或容量核心识别的机构大票/中军特征。"
           },
-          "current_price": 78.42,
+          "current_price": 78.21,
           "predicted_upside_pct_range": {
-            "low": 45.0013,
-            "center": 45.0013,
-            "high": 45.0013
+            "low": 44.9942,
+            "center": 44.9942,
+            "high": 44.9942
           },
           "predicted_target_price_range": {
-            "low": 113.71,
-            "center": 113.71,
-            "high": 113.71,
+            "low": 113.4,
+            "center": 113.4,
+            "high": 113.4,
             "currency": "CNY"
           },
           "fresh_calculation_upside_pct_range": {
@@ -766,21 +766,21 @@
             "high": 45.0
           },
           "fresh_calculation_target_price_range": {
-            "low": 113.71,
-            "center": 113.71,
-            "high": 113.71,
+            "low": 113.4,
+            "center": 113.4,
+            "high": 113.4,
             "currency": "CNY"
           },
           "target_price_calculation_signal": {
             "status": "price_rebased_from_persisted_upside",
             "source": "oneil_calculator",
             "target_price_range": {
-              "low": 113.71,
-              "center": 113.71,
-              "high": 113.71,
+              "low": 113.4,
+              "center": 113.4,
+              "high": 113.4,
               "currency": "CNY"
             },
-            "current_price": 78.42,
+            "current_price": 78.21,
             "reason_text": "沿用低频维护的上涨百分比区间，并按最新收盘价重新映射为当前价格目标区间。"
           },
           "factor_score_map": {
@@ -835,7 +835,7 @@
             "stock_name": "东山精密",
             "updated_at": "2026-11-01",
             "source_result_date": "2026-10-30",
-            "latest_trade_date": "2026-12-18",
+            "latest_trade_date": "2026-12-21",
             "research_coverage_status": "can_slim_available",
             "source": "target_price_calculator_db",
             "price_refresh_source": "can_slim_research_db.current_fundamental_signal"
@@ -948,9 +948,9 @@
           "oneil_canslim_view": {
             "level": "strong",
             "target_price_range": {
-              "low": 31.94,
-              "center": 32.47,
-              "high": 32.47,
+              "low": 32.42,
+              "center": 32.95,
+              "high": 32.95,
               "currency": "CNY"
             },
             "bull_case_text": "目标区间由 oneil_calculator_signal 锁定；Top selector 只判断该区间是否能被 CAN SLIM 证据支持，不再自行改写数值。",
@@ -960,8 +960,8 @@
           "invalid_condition": "若 Q4 业绩增速显著放缓（EPS 增速跌破 25%）、CPO/光通信板块持续退潮且大资金继续大幅流出、空芯光纤无法实现商业化收入贡献、或跌破前低支撑且短期无法收复，则目标区间失效。",
           "calculator_lock_status": "locked",
           "current_price_reference": {
-            "latest_trade_date": "2026-12-18",
-            "latest_close_price": 22.39,
+            "latest_trade_date": "2026-12-21",
+            "latest_close_price": 22.72,
             "source": "publish_price_refresh.tushare_daily"
           },
           "target_price_consistency_status": "ready"
@@ -974,16 +974,16 @@
             "source": "rule_fallback",
             "reason_text": "近20日平均换手率约4.791%，20日平均成交额约5355480.8938，20日平均流通市值约10732190.9791，符合低换手、高容量承接或容量核心识别的机构大票/中军特征。"
           },
-          "current_price": 22.39,
+          "current_price": 22.72,
           "predicted_upside_pct_range": {
-            "low": 42.653,
-            "center": 45.0201,
-            "high": 45.0201
+            "low": 42.6937,
+            "center": 45.0264,
+            "high": 45.0264
           },
           "predicted_target_price_range": {
-            "low": 31.94,
-            "center": 32.47,
-            "high": 32.47,
+            "low": 32.42,
+            "center": 32.95,
+            "high": 32.95,
             "currency": "CNY"
           },
           "fresh_calculation_upside_pct_range": {
@@ -992,21 +992,21 @@
             "high": 45.0
           },
           "fresh_calculation_target_price_range": {
-            "low": 31.95,
-            "center": 32.47,
-            "high": 32.47,
+            "low": 32.42,
+            "center": 32.94,
+            "high": 32.94,
             "currency": "CNY"
           },
           "target_price_calculation_signal": {
             "status": "price_rebased_from_persisted_upside",
             "source": "oneil_calculator",
             "target_price_range": {
-              "low": 31.94,
-              "center": 32.47,
-              "high": 32.47,
+              "low": 32.42,
+              "center": 32.95,
+              "high": 32.95,
               "currency": "CNY"
             },
-            "current_price": 22.39,
+            "current_price": 22.72,
             "reason_text": "沿用低频维护的上涨百分比区间，并按最新收盘价重新映射为当前价格目标区间。"
           },
           "factor_score_map": {
@@ -1061,7 +1061,7 @@
             "stock_name": "中天科技",
             "updated_at": "2026-11-01",
             "source_result_date": "2026-10-30",
-            "latest_trade_date": "2026-12-18",
+            "latest_trade_date": "2026-12-21",
             "research_coverage_status": "can_slim_available",
             "source": "target_price_calculator_db",
             "price_refresh_source": "can_slim_research_db.current_fundamental_signal"
@@ -1168,9 +1168,9 @@
           "oneil_canslim_view": {
             "level": "medium",
             "target_price_range": {
-              "low": 9.21,
-              "center": 9.21,
-              "high": 9.49,
+              "low": 9.23,
+              "center": 9.23,
+              "high": 9.51,
               "currency": "CNY"
             },
             "bull_case_text": "目标区间由 oneil_calculator_signal 锁定；Top selector 只判断该区间是否能被 CAN SLIM 证据支持，不再自行改写数值。",
@@ -1180,8 +1180,8 @@
           "invalid_condition": "目标区间失效条件：1）下一季度扣非净利继续下滑或经营现金流无改善；2）算力铜材业务收入占比未能量化验证或低于预期；3）CPO/人形机器人主线退潮导致概念溢价消失；4）铜价大幅波动压缩加工毛利。",
           "calculator_lock_status": "locked",
           "current_price_reference": {
-            "latest_trade_date": "2026-12-18",
-            "latest_close_price": 9.21,
+            "latest_trade_date": "2026-12-21",
+            "latest_close_price": 9.23,
             "source": "publish_price_refresh.tushare_daily"
           },
           "target_price_consistency_status": "target_range_not_above_current_price",
@@ -1195,16 +1195,16 @@
             "source": "rule_fallback",
             "reason_text": "近20日平均换手率约5.2036%，20日平均成交额约1096222.3435，20日平均流通市值约2072723.6307，符合低换手、高容量承接或容量核心识别的机构大票/中军特征。"
           },
-          "current_price": 9.21,
+          "current_price": 9.23,
           "predicted_upside_pct_range": {
             "low": 0.0,
             "center": 0.0,
-            "high": 3.0402
+            "high": 3.0336
           },
           "predicted_target_price_range": {
-            "low": 9.21,
-            "center": 9.21,
-            "high": 9.49,
+            "low": 9.23,
+            "center": 9.23,
+            "high": 9.51,
             "currency": "CNY"
           },
           "fresh_calculation_upside_pct_range": {
@@ -1213,21 +1213,21 @@
             "high": 3.0
           },
           "fresh_calculation_target_price_range": {
-            "low": 9.21,
-            "center": 9.21,
-            "high": 9.49,
+            "low": 9.23,
+            "center": 9.23,
+            "high": 9.51,
             "currency": "CNY"
           },
           "target_price_calculation_signal": {
             "status": "price_rebased_from_persisted_upside",
             "source": "oneil_calculator",
             "target_price_range": {
-              "low": 9.21,
-              "center": 9.21,
-              "high": 9.49,
+              "low": 9.23,
+              "center": 9.23,
+              "high": 9.51,
               "currency": "CNY"
             },
-            "current_price": 9.21,
+            "current_price": 9.23,
             "reason_text": "沿用低频维护的上涨百分比区间，并按最新收盘价重新映射为当前价格目标区间。"
           },
           "factor_score_map": {
@@ -1276,7 +1276,7 @@
             "stock_name": "金田股份",
             "updated_at": "2026-11-01",
             "source_result_date": "2026-10-30",
-            "latest_trade_date": "2026-12-18",
+            "latest_trade_date": "2026-12-21",
             "research_coverage_status": "can_slim_available",
             "source": "target_price_calculator_db",
             "price_refresh_source": "can_slim_research_db.current_fundamental_signal"
@@ -1386,9 +1386,9 @@
           "oneil_canslim_view": {
             "level": "medium",
             "target_price_range": {
-              "low": 39.0,
-              "center": 39.0,
-              "high": 40.17,
+              "low": 40.31,
+              "center": 40.31,
+              "high": 41.52,
               "currency": "CNY"
             },
             "bull_case_text": "目标区间由 oneil_calculator_signal 锁定；Top selector 只判断该区间是否能被 CAN SLIM 证据支持，不再自行改写数值。",
@@ -1398,8 +1398,8 @@
           "invalid_condition": "目标区间在以下条件下失效：（1）下一季度财报显示利润增速低于15%或EPS继续同比下降；（2）经营现金流/利润比持续低于0.7；（3）合同负债未能转化为收入增长；（4）CPO/半导体/人形机器人主线同步退潮；（5）股价跌破当前支撑位且持续缩量。",
           "calculator_lock_status": "locked",
           "current_price_reference": {
-            "latest_trade_date": "2026-12-18",
-            "latest_close_price": 39.0,
+            "latest_trade_date": "2026-12-21",
+            "latest_close_price": 40.31,
             "source": "publish_price_refresh.tushare_daily"
           },
           "target_price_consistency_status": "target_range_not_above_current_price",
@@ -1413,16 +1413,16 @@
             "source": "rule_fallback",
             "reason_text": "近20日平均换手率约1.8396%，20日平均成交额约236862.0814，20日平均流通市值约1242482.3093，符合低换手、高容量承接或容量核心识别的机构大票/中军特征。"
           },
-          "current_price": 39.0,
+          "current_price": 40.31,
           "predicted_upside_pct_range": {
             "low": 0.0,
             "center": 0.0,
-            "high": 3.0
+            "high": 3.0017
           },
           "predicted_target_price_range": {
-            "low": 39.0,
-            "center": 39.0,
-            "high": 40.17,
+            "low": 40.31,
+            "center": 40.31,
+            "high": 41.52,
             "currency": "CNY"
           },
           "fresh_calculation_upside_pct_range": {
@@ -1431,21 +1431,21 @@
             "high": 3.0
           },
           "fresh_calculation_target_price_range": {
-            "low": 39.0,
-            "center": 39.0,
-            "high": 40.17,
+            "low": 40.31,
+            "center": 40.31,
+            "high": 41.52,
             "currency": "CNY"
           },
           "target_price_calculation_signal": {
             "status": "price_rebased_from_persisted_upside",
             "source": "oneil_calculator",
             "target_price_range": {
-              "low": 39.0,
-              "center": 39.0,
-              "high": 40.17,
+              "low": 40.31,
+              "center": 40.31,
+              "high": 41.52,
               "currency": "CNY"
             },
-            "current_price": 39.0,
+            "current_price": 40.31,
             "reason_text": "沿用低频维护的上涨百分比区间，并按最新收盘价重新映射为当前价格目标区间。"
           },
           "factor_score_map": {
@@ -1494,7 +1494,7 @@
             "stock_name": "快克智能",
             "updated_at": "2026-11-01",
             "source_result_date": "2026-10-30",
-            "latest_trade_date": "2026-12-18",
+            "latest_trade_date": "2026-12-21",
             "research_coverage_status": "can_slim_available",
             "source": "target_price_calculator_db",
             "price_refresh_source": "can_slim_research_db.current_fundamental_signal"
@@ -1608,9 +1608,9 @@
           "oneil_canslim_view": {
             "level": "medium",
             "target_price_range": {
-              "low": 48.71,
-              "center": 48.71,
-              "high": 51.14,
+              "low": 49.14,
+              "center": 49.14,
+              "high": 51.59,
               "currency": "CNY"
             },
             "bull_case_text": "目标区间由 oneil_calculator_signal 锁定；Top selector 只判断该区间是否能被 CAN SLIM 证据支持，不再自行改写数值。",
@@ -1620,8 +1620,8 @@
           "invalid_condition": "若公司发布业绩扭亏预告、玻璃基板在先进封装/CPO 方向获得明确大额订单、产能投产并贡献收入、或主线情绪再次进入主升期且股价走势修复至站上 20 日线并出现放量突破结构，则当前目标区间判断可能失效，需要重新评估。",
           "calculator_lock_status": "locked",
           "current_price_reference": {
-            "latest_trade_date": "2026-12-18",
-            "latest_close_price": 48.71,
+            "latest_trade_date": "2026-12-21",
+            "latest_close_price": 49.14,
             "source": "publish_price_refresh.tushare_daily"
           }
         },
@@ -1633,16 +1633,16 @@
             "source": "rule_fallback",
             "reason_text": "现价大幅超过旧机构目标价，按高位主题交易折价配置。"
           },
-          "current_price": 48.71,
+          "current_price": 49.14,
           "predicted_upside_pct_range": {
             "low": 0.0,
             "center": 0.0,
-            "high": 4.9887
+            "high": 4.9858
           },
           "predicted_target_price_range": {
-            "low": 48.71,
-            "center": 48.71,
-            "high": 51.14,
+            "low": 49.14,
+            "center": 49.14,
+            "high": 51.59,
             "currency": "CNY"
           },
           "fresh_calculation_upside_pct_range": {
@@ -1651,21 +1651,21 @@
             "high": 5.0
           },
           "fresh_calculation_target_price_range": {
-            "low": 48.71,
-            "center": 48.71,
-            "high": 51.15,
+            "low": 49.14,
+            "center": 49.14,
+            "high": 51.6,
             "currency": "CNY"
           },
           "target_price_calculation_signal": {
             "status": "price_rebased_from_persisted_upside",
             "source": "oneil_calculator",
             "target_price_range": {
-              "low": 48.71,
-              "center": 48.71,
-              "high": 51.14,
+              "low": 49.14,
+              "center": 49.14,
+              "high": 51.59,
               "currency": "CNY"
             },
-            "current_price": 48.71,
+            "current_price": 49.14,
             "reason_text": "沿用低频维护的上涨百分比区间，并按最新收盘价重新映射为当前价格目标区间。"
           },
           "factor_score_map": {
@@ -1720,7 +1720,7 @@
             "stock_name": "沃格光电",
             "updated_at": "2026-11-01",
             "source_result_date": "2026-10-30",
-            "latest_trade_date": "2026-12-18",
+            "latest_trade_date": "2026-12-21",
             "research_coverage_status": "can_slim_available",
             "source": "target_price_calculator_db",
             "price_refresh_source": "can_slim_research_db.current_fundamental_signal"
@@ -3226,7 +3226,7 @@
       "added_count": 30
     },
     "published_source_date": "2026-11-26",
-    "published_price_refreshed_at": "2026-12-19T22:00:36",
+    "published_price_refreshed_at": "2026-12-22T00:22:26",
     "published_price_refresh_source": "tushare.daily"
   }
 }
